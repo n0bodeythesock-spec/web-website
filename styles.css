@@ -1,0 +1,13 @@
+Body{
+	background-image: url(background.jpeg);
+}
+h1 {
+  font-size: 90px;
+  color: lightblue;
+  text-align: center;
+}
+
+p {
+  font-family: verdana;
+  font-size: 20px;
+}
